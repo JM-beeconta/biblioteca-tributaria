@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:08:12.922Z",
+  "generated_at": "2026-11-28T18:29:40.116Z",
   "total_documents": 18745,
   "by_source": {
     "BCN": 5156,
@@ -91,9 +91,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1004,
+  "touched_documents": 5385,
   "changed_documents": 2,
-  "last_scrape_at": "2026-11-28T04:08:11.898Z",
+  "last_scrape_at": "2026-11-28T18:29:39.092Z",
   "bcn_coverage": {
     "base": [
       {
@@ -156,13 +156,8 @@
       }
     ],
     "modifiers_expected": 127,
-    "modifiers_stored": 126,
-    "missing": [
-      {
-        "idNorma": 206181,
-        "label": "Decreto 749 EXENTO"
-      }
-    ],
+    "modifiers_stored": 127,
+    "missing": [],
     "listing_errors": [],
     "unavailable_in_leychile": [
       {
