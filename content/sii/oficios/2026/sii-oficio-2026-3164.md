@@ -1,0 +1,111 @@
+# Oficio N° 3164 de 2026
+
+- Fuente: SII
+- Tipo: oficio
+- Número: 3164
+- Año: 2026
+- Fecha: 2026-11-26
+- Categoría: IVA
+- Fuente oficial: https://www4.sii.cl/gabineteAdmInternet/descargaArchivo?nombreDocumento=3164-26%2F11%2F2026.pdf&extension=pdf&acc=download&id=f907c5e8-891b-437f-bf23-6aefd353dd95&mediaType=application%2Fpdf
+- Hash SHA-256: ec81b6a061b529d173e9e9cc221b15562c203dcedb18a2f0fb45b2441220ee88
+
+## Resumen
+
+Recuperación del impuesto específico al petróleo diésel por empresa transportista
+
+## Referencias detectadas
+
+- {"type":"circular","number":32,"year":1986}
+- {"type":"oficio","number":1501,"year":2004}
+- {"type":"oficio","number":2727,"year":2007}
+
+## Texto extraído
+
+VENTAS Y SERVICIOS – LEY SOBRE IMPUESTO A LAS – ART. 24 – LEY N° 20.658,
+  ARTÍCULO ÚNICO – LEY N° 19.764, ART. 2 – LEY N° 18.502, ART. 6 – DECRETO
+SUPREMO N° 311 DE 1986, MINISTERIO DE HACIENDA – CIRCULAR N° 32 DE 1986
+– OFICIOS N° 1348 DE 2025, N° 608 DE 2015, N° 2727, 2358, N° 2592, N° 2360 DE 2007 Y
+              OFICIO N° 1501 DE 2004 (ORD. N° 3164, DE 26.11.2026)
+
+
+Recuperación del impuesto específico al petróleo diésel por empresa transportista
+De acuerdo con su presentación, una empresa dedicada al transporte de carga terrestre, cuyos
+camiones cumplen los requisitos previstos en la Ley N° 19.764 para acogerse al régimen de
+recuperación parcial del impuesto específico al petróleo diésel, consulta si la adquisición de dicho
+combustible a granel, su almacenamiento temporal en estanques de su propiedad y su posterior
+utilización para abastecer sus camiones y maquinarias resulta compatible con el goce del referido
+beneficio.
+Asimismo, consulta sobre la forma de acreditar el impuesto específico soportado y los antecedentes,
+registros, controles y demás antecedentes que debe mantener para acreditar el destino del
+combustible particularmente cuando desde un mismo estanque se abastezcan tanto camiones
+acogidos al beneficio como otros vehículos, equipos o maquinarias que no tienen derecho a este.
+Al respecto se informa que, si bien las empresas que desarrollen actividades de transporte de carga
+terrestre1 no tienen derecho a recuperar el impuesto específico al petróleo diésel conforme a la Ley
+N° 18.502, pueden recuperarlo en los términos establecidos en la Ley N° 19.7642. Este criterio ha
+sido reiterado por este Servicio, distinguiendo entre el régimen general de recuperación y aquel
+establecido especialmente para las empresas de transporte de carga3.
+Por su parte, conforme con lo dispuesto en el inciso primero del artículo 2° de la Ley N° 19.764,
+las empresas de transporte de carga que sean propietarias o arrendatarias con opción de compra de
+camiones de un peso bruto vehicular igual o superior a 3.860 kilogramos, podrán recuperar un
+porcentaje de las sumas pagadas por dichos vehículos, por concepto del impuesto específico al
+petróleo diésel establecido en el artículo 6° de la Ley N° 18.5024.
+A su turno, según dispone el inciso cuarto del artículo 2° de la Ley N° 19.764, el mecanismo de
+recuperación consiste en la imputación contra el débito fiscal del porcentaje de impuesto específico
+al petróleo diésel que se tiene derecho a recuperar, soportado en las adquisiciones de petróleo diésel
+que se realicen en el mismo período tributario en que se determine el débito respectivo o bien dentro
+del plazo establecido en el inciso final del artículo 24 de la Ley sobre Impuesto a las Ventas y
+Servicios (LIVS).
+Para estos efectos, el porcentaje de impuesto específico al petróleo diésel que se tiene derecho a
+recuperar tendrá el carácter de crédito fiscal respecto del IVA y, por consiguiente, le serán
+aplicables todas las normas que a este respecto contiene la LIVS y la reglamentación respectiva.
+De las normas señaladas no se advierte que la adquisición de petróleo diésel a granel ni su
+almacenamiento temporal en estanques de propiedad de la empresa impidan, por sí solos, acceder
+a la recuperación prevista en el artículo 2° de la Ley N° 19.764, en la medida que se cumplan los
+requisitos legales y pueda acreditarse que el combustible respecto del cual se solicita la recuperación
+fue efectivamente utilizado en los camiones comprendidos en dicho régimen.
+Por su parte, respecto del petróleo diésel utilizado en maquinarias, equipos u otros vehículos
+distintos de los camiones que cumplen los requisitos de la Ley N° 19.764, la empresa no podrá
+recuperar el impuesto específico conforme a dicha ley, por no destinarse el combustible a los
+vehículos comprendidos en ese régimen. Asimismo, por tratarse de una empresa de transporte
+terrestre, tampoco resulta aplicable a su respecto el sistema general de recuperación establecido
+conforme a la Ley N° 18.502.
+
+
+
+1
+  Esto es reafirmado por el artículo 1° del Decreto Supremo N° 311 de Hacienda de 1986, que contiene el Reglamento de la citada
+  norma legal y por la Circular N° 32 de 1986 de este Servicio.
+2
+  Ver oficios N° 1348 de 2025, N° 608 de 2015, N° 2358, N° 2592, N° 2360 de 2007 y N° 1501 de 2004.
+3
+  Oficio N° 2727 de 2007.
+4
+  El artículo único de la Ley N° 20.658, fijó en forma excepcional la tabla que contiene dichos porcentajes, la cual se encuentra vigente
+  hasta el 31.12.2026.
+                                                 2
+
+
+
+
+En consecuencia, la circunstancia que, desde un mismo estanque, se abastezcan tanto camiones
+comprendidos en el régimen de la Ley N° 19.764 como maquinarias, equipos u otros vehículos que
+no dan derecho a la recuperación no obsta, por sí sola, a la procedencia del beneficio respecto de
+los primeros. Con todo, corresponderá al contribuyente mantener los antecedentes que permitan
+determinar y acreditar la cantidad de combustible efectivamente destinada a los camiones que
+cumplen los requisitos establecidos en dicha ley, sin que corresponda incluir en la recuperación el
+impuesto asociado al combustible destinado a los restantes vehículos, equipos o maquinarias.
+Finalmente, se hace presente que los supuestos de hecho respectivos, incluido el destino efectivo
+del combustible y la suficiencia de los antecedentes mantenidos para acreditarlo, no pueden ser
+evaluados a priori, por lo que su concurrencia definitiva debe ser establecida en el correspondiente
+proceso de fiscalización
+
+
+                              CAROLINA SARAVIA MORALES
+                                    DIRECTORA (S)
+
+
+
+
+                                  Oficio N° 3164, de 26.11.2026
+                                    Subdirección Normativa
+                                  Depto. de Impuestos Indirectos
