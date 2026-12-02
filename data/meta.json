@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T11:08:04.487Z",
-  "total_documents": 18749,
+  "generated_at": "2026-12-02T08:18:16.827Z",
+  "total_documents": 18750,
   "by_source": {
     "BCN": 5156,
-    "SII": 13593
+    "SII": 13594
   },
   "by_type": {
     "articulo": 4723,
     "norma": 433,
+    "oficio": 7798,
     "resolucion": 2038,
-    "oficio": 7797,
     "circular": 3758
   },
   "by_year": {
@@ -66,7 +66,7 @@
     "2023": 695,
     "2024": 450,
     "2025": 599,
-    "2026": 1196,
+    "2026": 1197,
     "2027": 248,
     "2029": 164,
     "sin-fecha": 191
@@ -91,9 +91,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1008,
-  "changed_documents": 3,
-  "last_scrape_at": "2026-12-01T11:08:03.453Z",
+  "touched_documents": 5390,
+  "changed_documents": 23,
+  "last_scrape_at": "2026-12-02T08:18:15.814Z",
   "bcn_coverage": {
     "base": [
       {
