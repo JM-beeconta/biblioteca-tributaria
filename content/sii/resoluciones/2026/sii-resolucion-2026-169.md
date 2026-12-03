@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Establece procedimiento para suscribir acuerdos de cooperación y adherirse al modelo de sostenibilidad tributaria para pequeñas y medianas empresas. Fuente: Subdirección de Asistencia al Contribuyente
+n de Asistencia al Contribuyente Establece procedimiento para suscribir acuerdos de cooperación y adherirse al modelo de sostenibilidad tributaria para pequeñas y medianas empresas. Fuente: Subdirección de Asistencia al Contribuyente
 
 ## Referencias detectadas
 

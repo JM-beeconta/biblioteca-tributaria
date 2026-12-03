@@ -4,7 +4,7 @@
 - Tipo: circular
 - Número: 45
 - Año: 2026
-- Fecha: 2026-12-03
+- Fecha: 2026-12-02
 - Categoría: Circulares
 - Fuente oficial: https://www.sii.cl/normativa_legislacion/circulares/2026/circu45.pdf
 - Hash SHA-256: 1bcb65154487573784e546ace1ef17cd191f4de6bca74b3be2a6c48f56d72a69
