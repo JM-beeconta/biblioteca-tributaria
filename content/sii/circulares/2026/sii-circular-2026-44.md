@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Informa tabla de cálculos de reajustes y multas para el mes de diciembre 2026. Fuente: Subdirección Fiscalizacion
+Fuente: Subdirección Normativa Informa tabla de cálculos de reajustes y multas para el mes de diciembre 2026. Fuente: Subdirección Fiscalizacion
 
 ## Referencias detectadas
 
