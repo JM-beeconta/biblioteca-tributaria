@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Imparte instrucciones sobre la rebaja del 50% del impuesto a las donaciones establecido en la Ley N° 16.271, sobre Impuesto a las Herencias, Asignaciones y Donaciones, de conformidad con lo dispuesto en el artículo primero transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
+Fuente: Subdirección Normativa Imparte instrucciones sobre la rebaja del 50% del impuesto a las donaciones establecido en la Ley N° 16.271, sobre Impuesto a las Herencias, Asignaciones y Donaciones, de conformidad con lo dispuesto en el artículo primero transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
 
 ## Referencias detectadas
 
