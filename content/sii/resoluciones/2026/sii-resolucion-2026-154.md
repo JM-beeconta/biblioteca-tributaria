@@ -7,7 +7,7 @@
 - Fecha: 2026-11-06
 - Categoría: Resoluciones
 - Fuente oficial: https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso154.pdf
-- Hash SHA-256: e2991df0331a6998b5ec1d96015749ef92585a9d5156674c144750b89ae44e58
+- Hash SHA-256: 709fe43f0df959ea633081a73118e85ae58b227f56a70b4d2bc6ce48974c57c3
 
 ## Resumen
 
@@ -46,8 +46,8 @@ Resolución N° 36 de 2024, de la Contraloría General de la República, Decreto
                                         CONSIDERANDO:
 
                                       1°. Que, en juicio en actual tramitación ante el Segundo
-Juzgado de Letras del Trabajo de Santiago, en causa RIT T-2212-2025, caratulada “BRAVO/SII
-DIRECCIÓN REGIONAL”, se ha citado a los demandados, a la audiencia de conciliación,
+Juzgado de Letras del Trabajo de Santiago, en causa RIT T-         -2025, caratulada BRAVO/SII
+DIRECCIÓN REGIONAL , se ha citado a los demandados, a la audiencia de conciliación,
 contestación y prueba, la que ha sido programada para el día 12.11.2026;
 
                                         2°. Que, según ordena la resolución que fija la referida
@@ -67,18 +67,18 @@ la audiencia fijada para absolver posiciones en el juicio señalado en el consid
                                         6°. Las necesidades del Servicio,
 
                                         SE RESUELVE:
-                                      1°. Delégase la facultad de absolver posiciones, en
+                                       1°. Delégase la facultad de absolver posiciones, en
 representación del Servicio de Impuestos Internos y, de este Director, en audiencia de juicio
-substanciado ante el Segundo Juzgado de Letras del Trabajo de Santiago, en causa RIT T-2212-
-2025, caratulada “BRAVO/SII DIRECCIÓN REGIONAL”, en doña Silvia Elizabeth Escuti Popelka,
-RUT N° 12.120.049-K, directivo, Planta, grado 5° EUS, de la Subdirección de Desarrollo de
+substanciado ante el Segundo Juzgado de Letras del Trabajo de Santiago, en causa RIT T-       -
+2025, caratulada                                       en doña Silvia Elizabeth Escuti Popelka,
+RUT N°                 , directivo, Planta, grado 5° EUS, de la Subdirección de Desarrollo de
 Personas, del Servicio de Impuestos Internos.
 
                                       2º. La delegación se extiende para efectos de absolver
 posiciones en la audiencia de juicio de fecha 12.11.2026, o en la fecha que aquella se realice.
 
                                      3°. Una vez tramitada, publíquese la presente resolución exenta
-en el portal web del Servicio de Impuestos Internos, en el banner “Gobierno Transparente”, al objeto
+                                                                                               al objeto
 de dar cumplimiento a lo previsto en el artículo 7° de la Ley N° 20.285, sobre Acceso a la Información
 Pública y 51 de su Reglamento.
 
@@ -89,26 +89,9 @@ ANÓTESE, COMUNÍQUESE Y PUBLÍQUESE EN EL PORTAL DE GOBIERNO TRANSPARENTE
 
 
 
-                                        JORGE           Firmado digitalmente
-                                        RODRIGO         por JORGE RODRIGO
-                                                        TRUJILLO PUENTES
-                                        TRUJILLO        Fecha: 2026.11.06
-                                        PUENTES         21:40:20 -03'00'
+                                             DIRECTOR
 
 
-
-
-                                            DIRECTOR
-
-          Firmado
-          digitalmente
-BÁRBARA por BÁRBARA
-CAROLINA CAROLINA
-         OLIVARES
-OLIVARES BADILLA
-BADILLA Fecha:
-         2026.11.06
-          17:20:20 -03'00'
 
 
 KDA/AAS

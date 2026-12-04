@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Modifica resolución exenta n°156 de 2026, en los términos que indica. Fuente: Subdirección de Asistencia al Contribuyente
+: Subdirección de Avaluaciones Modifica resolución exenta n°156 de 2026, en los términos que indica. Fuente: Subdirección de Asistencia al Contribuyente
 
 ## Referencias detectadas
 

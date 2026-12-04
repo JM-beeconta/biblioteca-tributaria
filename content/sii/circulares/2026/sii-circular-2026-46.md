@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Imparte instrucciones sobre la exención transitoria y opcional de Impuesto al Valor Agregado a la venta de viviendas nuevas, establecida en el artículo cuarto transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
+Fuente: Subdirección Normativa Imparte instrucciones sobre la exención transitoria y opcional de Impuesto al Valor Agregado a la venta de viviendas nuevas, establecida en el artículo cuarto transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
 
 ## Referencias detectadas
 
