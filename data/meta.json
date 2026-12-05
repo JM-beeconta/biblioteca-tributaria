@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:51:44.374Z",
+  "generated_at": "2026-12-05T19:04:05.805Z",
   "total_documents": 18759,
   "by_source": {
     "BCN": 5156,
@@ -91,9 +91,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1018,
-  "changed_documents": 2,
-  "last_scrape_at": "2026-12-05T03:51:43.502Z",
+  "touched_documents": 3928,
+  "changed_documents": 490,
+  "last_scrape_at": "2026-12-05T19:04:04.784Z",
   "bcn_coverage": {
     "base": [
       {
@@ -155,10 +155,21 @@
         ]
       }
     ],
-    "modifiers_expected": 127,
-    "modifiers_stored": 127,
-    "missing": [],
-    "listing_errors": [],
+    "modifiers_expected": 97,
+    "modifiers_stored": 95,
+    "missing": [
+      {
+        "idNorma": 1059576,
+        "label": "Decreto 24 EXENTO"
+      },
+      {
+        "idNorma": 267308,
+        "label": "Decreto 1215 EXENTO"
+      }
+    ],
+    "listing_errors": [
+      "LIVS"
+    ],
     "unavailable_in_leychile": [
       {
         "modifies": "LTE",
