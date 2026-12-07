@@ -40,7 +40,7 @@ async function onDocument(doc, body) {
   await fs.writeFile(target, markdownDocument(merged, body), 'utf8');
 }
 
-await crawlBcn({ onDocument, includeHistory: true, log });
+const coverage = await crawlBcn({ onDocument, includeHistory: true, log });
 const documents = [...docs.values()];
 const historical = documents.filter((doc) => doc.historical_version).length;
 const article31 = documents.some((doc) => doc.type === 'articulo' && doc.norm_code === 'LIR' && String(doc.article) === '31');
@@ -48,6 +48,7 @@ const stats = {
   generated_at: new Date().toISOString(),
   ...libraryStats(documents),
   historical_documents: historical,
+  bcn_coverage: coverage,
   has_lir_article_31: article31,
   logs: logs.slice(-250),
 };

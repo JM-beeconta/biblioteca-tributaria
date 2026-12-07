@@ -20,4 +20,4 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: npm run build
-      - run: node -e "const r=require('./dist/data/integrity.json'); if(!Array.isArray(r.required)||r.required.length<6)process.exit(1); console.log(JSON.stringify(r.required,null,2))"
+      - run: node scripts/verify-priority.mjs
