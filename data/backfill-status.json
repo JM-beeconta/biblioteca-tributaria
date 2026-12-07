@@ -1,9 +1,8 @@
 {
   "status": "completed",
-  "campaign": "recarga-2026-10-23",
   "requested_at": "2026-10-24T00:14:39.435Z",
-  "updated_at": "2026-10-24T02:03:45.849Z",
-  "completed_at": "2026-10-24T02:03:45.849Z",
+  "updated_at": "2026-12-07T19:19:49.437Z",
+  "completed_at": "2026-12-07T19:19:49.437Z",
   "total_ranges": 14,
   "completed_ranges": [
     "Gapfill-2025-2026",
@@ -19,10 +18,11 @@
     "Gapfill-1985-1988",
     "Gapfill-1981-1984",
     "Gapfill-1977-1980",
-    "Gapfill-1974-1976"
+    "Gapfill-1974-1976",
+    "BCN"
   ],
-  "completed_count": 14,
-  "last_completed_range": "Gapfill-1974-1976",
-  "last_range_documents": 406,
-  "total_documents": 18694
+  "completed_count": 15,
+  "last_completed_range": "BCN",
+  "last_range_documents": 1974,
+  "total_documents": 19013
 }

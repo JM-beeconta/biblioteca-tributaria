@@ -7,7 +7,7 @@
 - Fecha: N/A
 - Categoría: Rentas Municipales
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=18967
-- Hash SHA-256: 32ea1f693c71df1402d9ced8fd3a3543df068385114b3a087b03d8f01b7789b8
+- Hash SHA-256: 8bb65fe704023dff7d0fdac5e0f4a538611d48cb1e9427389130dcabdaad61d9
 
 ## Resumen
 
@@ -523,14 +523,14 @@ Los pagos que al efecto se realicen se aceptarán como gastos en el año en que 
 Las sumas que por este concepto reciban los mencionados establecimientos sólo podrán destinarlas a solventar sus gastos o a efectuar ampliaciones o mejoras de sus edificios e instalaciones.
 Las donaciones que se efectúen a los establecimientos señalados en el inciso cuarto de este artículo no requerirán el trámite de la insinuación y estarán exentas de todo impuesto.
 
-T Ley 21440
-Art. 1
-D.O. 12.04.2022 ÍTULO VIII BIS
+TÍTULO VIII BIS
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 De las donaciones a entidades sin fines de lucro
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 A.- Régimen de donaciones a entidades sin fines de lucro. Las donaciones en dinero o bienes corporales e incorporales a favor de las entidades sin fines de lucro inscritas en el registro público que se señala en el artículo 46 F tendrán derecho a los beneficios que se establecen en este Título, de acuerdo con los procedimientos, requisitos y condiciones que se indican en los artículos siguientes.
+Artículo 46 A.- Régimen de donaciones a entidades sin fines de lucro. Las donaciones en dinero o bienes corporales e incorporales a favor de las entidades sin fines de lucro inscritas en el registro público que se señala en el artículo 46 F tendrán derecho a los beneficios que se establecen en este Título, de acuerdo con los procedimientos, requisitos y condiciones que se indican en los artículos siguientes.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 Los bienes incorporales sólo podrán ser objeto de donación en aquellos casos en que se encuentren sujetos a registro o inscripción por disposición legal.
 Cuando Ley 21713
 Art. 6 N° 1 a)
@@ -579,9 +579,9 @@ D.O. 24.10.2024 los efectos del presente Título se entenderá como actividad ef
 Un reglamento expedido por el Ministerio de Hacienda regulará la forma de acreditación del cumplimiento de los requisitos señalados en este artículo para la incorporación de las referidas entidades en el registro.
 Las donatarias no podrán recibir donaciones de los miembros de su directorio, sus cónyuges, convivientes civiles y ascendientes o descendientes hasta el segundo grado de consanguinidad. En caso de que el donante sea una persona jurídica, esta prohibición se aplicará a los directores del donante, sus socios o accionistas que posean el 10 por ciento o más del capital social, y sus respectivos cónyuges, convivientes civiles y ascendientes o descendientes hasta el segundo grado de consanguinidad. La Secretaría Técnica establecida en el artículo 46 F deberá eximir de esta prohibición a aquellas personas que donen a entidades que acrediten cumplir con los fines señalados en esta ley por un tiempo no inferior a dos años, y demuestren que su labor de beneficio público no está condicionada ni dirigida a beneficiar a candidatos a cargos de elección popular.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 B.- Beneficios de las donaciones a entidades sin fines de lucro. Las donaciones efectuadas de conformidad con el artículo 46 A otorgarán a los donantes y a las donatarias los siguientes beneficios, según corresponda:
+Artículo 46 B.- Beneficios de las donaciones a entidades sin fines de lucro. Las donaciones efectuadas de conformidad con el artículo 46 A otorgarán a los donantes y a las donatarias los siguientes beneficios, según corresponda:
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 
 A) La donación no estará afecta al impuesto a las donaciones establecido en la ley Nº 16.271.
 B) La donación estará liberada del trámite de insinuación contemplado en los artículos 1401 y siguientes del Código Civil y en los artículos 889 y siguientes del Código de Procedimiento Civil.
@@ -615,9 +615,9 @@ Adicionalmente Ley 21713
 Art. 6 N° 2
 D.O. 24.10.2024 en aquellos casos en que se otorguen los beneficios tributarios establecidos en el presente Título a la donación de un bien, pero sujeta a un plazo definido, el costo tributario del bien donado deberá disminuirse en un monto equivalente al del beneficio tributario al que accede el donante.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 C.- Donaciones de bienes corporales e incorporales y su valorización. Los contribuyentes del impuesto de primera categoría y aquellos acogidos al régimen de transparencia señalado en el número 8 de la letra D del artículo 14 de la Ley sobre Impuesto a la Renta valorizarán los bienes donados de acuerdo a su costo tributario, determinado de conformidad con las normas de aquella ley.
+Artículo 46 C.- Donaciones de bienes corporales e incorporales y su valorización. Los contribuyentes del impuesto de primera categoría y aquellos acogidos al régimen de transparencia señalado en el número 8 de la letra D del artículo 14 de la Ley sobre Impuesto a la Renta valorizarán los bienes donados de acuerdo a su costo tributario, determinado de conformidad con las normas de aquella ley.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 Los demás contribuyentes valorizarán los bienes donados de conformidad con las normas sobre valoración contenidas en el Capítulo VI del Título I de la ley Nº 16.271. Los bienes que no tengan una regla especial de valorización deberán valorizarse de acuerdo a su Ley 21713
 Art. 6 N° 3
 a) y b)
@@ -634,17 +634,17 @@ Las donaciones de bienes corporales no se afectarán con los impuestos de la Ley
 Las importaciones de bienes donados estarán liberadas de todo tipo de tributo, arancel aduanero, impuesto, derecho, tasa, cargo o cualquier otro cobro que les sea aplicable.
 El certificado de donación deberá indicar una descripción del bien donado y su valor.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 D.- Donaciones colectivas. Las donaciones reguladas en este Título podrán efectuarse por un donante actuando individualmente o por un grupo de donantes actuando en forma colectiva. Las donaciones efectuadas en forma colectiva podrán ser canalizadas o materializadas a través de asociaciones gremiales o entidades sin personalidad jurídica, en la forma que determine el reglamento señalado en el artículo 46 A. En estos casos, los beneficios tributarios se aplicarán a cada donante considerado individualmente.
+Artículo 46 D.- Donaciones colectivas. Las donaciones reguladas en este Título podrán efectuarse por un donante actuando individualmente o por un grupo de donantes actuando en forma colectiva. Las donaciones efectuadas en forma colectiva podrán ser canalizadas o materializadas a través de asociaciones gremiales o entidades sin personalidad jurídica, en la forma que determine el reglamento señalado en el artículo 46 A. En estos casos, los beneficios tributarios se aplicarán a cada donante considerado individualmente.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 E.- Buena fe de los donantes. En caso de verificarse una infracción o incumplimiento legal o reglamentario por parte de las entidades donatarias, los donantes de buena fe mantendrán todos los beneficios regulados en este Título, y sólo serán responsables si se prueba que han entregado antecedentes o información maliciosamente falsa o han actuado mediante abuso de formas o simulación a fin de obtener un beneficio tributario al cual no tenían derecho.
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 F.- Registro público de entidades donatarias. Créase una Secretaría Técnica, dependiente de la Subsecretaría de Hacienda, la cual deberá administrar el registro público en el que deberán inscribirse las entidades donatarias señaladas en el artículo 46 A, y cumplir con las demás obligaciones que se le impongan en el presente Título y en el Reglamento a que se refiere ese artículo.
+Artículo 46 E.- Buena fe de los donantes. En caso de verificarse una infracción o incumplimiento legal o reglamentario por parte de las entidades donatarias, los donantes de buena fe mantendrán todos los beneficios regulados en este Título, y sólo serán responsables si se prueba que han entregado antecedentes o información maliciosamente falsa o han actuado mediante abuso de formas o simulación a fin de obtener un beneficio tributario al cual no tenían derecho.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
+
+Artículo 46 F.- Registro público de entidades donatarias. Créase una Secretaría Técnica, dependiente de la Subsecretaría de Hacienda, la cual deberá administrar el registro público en el que deberán inscribirse las entidades donatarias señaladas en el artículo 46 A, y cumplir con las demás obligaciones que se le impongan en el presente Título y en el Reglamento a que se refiere ese artículo.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 Las entidades deberán solicitar la inscripción a la Secretaría Técnica mediante la presentación de un formulario electrónico a través de un portal de donaciones que se creará para estos efectos en el sitio web del Ministerio de Hacienda, el que deberá incluir, a lo menos, información sobre vínculos de parentesco entre los miembros del directorio y entre éstos y los trabajadores y proveedores de la entidad y grupos de interés relacionados, si los hubiere Ley 21713
 Art. 6 N° 4
 D.O. 24.10.2024 , entendiendo por éstos a las personas naturales o jurídicas que tengan una incidencia relevante en la dirección, financiamiento u operación de la donataria. La Secretaría Técnica deberá verificar el cumplimiento de los requisitos señalados en el artículo 46 A y, una vez verificado, deberá proceder a la inscripción sin más trámites. No podrán inscribirse en el registro las entidades que participen en actividades de naturaleza político partidista o que efectúen donaciones destinadas a dichas actividades. Tampoco podrán inscribirse en el registro las entidades que reciban donaciones de personas jurídicas en cuyos directorios participen candidatos a cargos de elección popular. Las limitaciones establecidas en el presente inciso respecto de candidatos a cargos de elección popular, sólo aplicarán desde seis meses antes de la fecha de inscripción de su postulación ante el Servicio Electoral y hasta seis meses después de realizada la elección de que se trate. Fuera de este período, no regirán tales limitaciones para quienes hayan sido candidatos o lo fueren en el futuro.
@@ -654,9 +654,9 @@ La Secretaría Técnica únicamente podrá rechazar, mediante resolución fundad
 Las entidades donatarias que no hayan recibido donaciones de acuerdo a este Título podrán abandonar el registro en cualquier momento a través de una declaración simple informada a la Secretaría Técnica. Por su parte, las entidades que hubiesen recibido donaciones deberán permanecer en el registro hasta la total utilización y rendición de los recursos donados, y en ningún caso podrán abandonarlo durante el período de veinticuatro meses contado desde la fecha de la solicitud de abandono.
 El reglamento señalado en el artículo 46 A establecerá el procedimiento de inscripción y eliminación del registro; los antecedentes que deberán acompañar los solicitantes, que deberán contener al menos los documentos que permitan la individualización de los donatarios y las partes relacionadas; las causales de eliminación, y todo lo relativo al funcionamiento y administración del registro y del portal a que se refiere el artículo siguiente.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 G.- Portal de donaciones. La Secretaría Técnica administrará un portal digital de libre acceso al público que mantendrá actualizada la siguiente información:
+Artículo 46 G.- Portal de donaciones. La Secretaría Técnica administrará un portal digital de libre acceso al público que mantendrá actualizada la siguiente información:
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 
 1. La nómina de las entidades inscritas en el registro con el detalle de quiénes son sus asociados o socios fundadores, directores, los estados financieros y los estatutos con sus modificaciones.
 2. La nómina histórica de las donaciones recibidas por las entidades inscritas en el registro, con indicación de su fecha, monto y si provienen desde el exterior.
@@ -665,9 +665,9 @@ D.O. 12.04.2022 rtículo 46 G.- Portal de donaciones. La Secretaría Técnica ad
 
 Dicho reglamento establecerá el funcionamiento de este Portal.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 H.- Obligaciones de las entidades donatarias. Las entidades inscritas en el registro público de entidades donatarias se encontrarán sujetas a las siguientes obligaciones:
+Artículo 46 H.- Obligaciones de las entidades donatarias. Las entidades inscritas en el registro público de entidades donatarias se encontrarán sujetas a las siguientes obligaciones:
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 
 1. Destinar las donaciones recibidas en conformidad al presente Título exclusivamente a las siguientes materias:
 
@@ -684,21 +684,21 @@ El reglamento podrá considerar, para efectos del requerimiento de información,
 5. Las entidades donatarias que desarrollen el fin indicado en el numeral 18 del artículo 46 A, letra B) deberán entregar a la Secretaría Técnica y al Servicio de Impuestos Internos la información adicional que dicho Servicio determine mediante resolución, sobre las actividades de ayuda humanitaria prestadas en el exterior u otras materias.
 6. Demás obligaciones que establezcan las leyes o el reglamento señalado en este Título.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 I.- Contraprestaciones. Las entidades donatarias no podrán efectuar prestación alguna, directa o indirectamente, en favor de los donantes, ya sea que dicha prestación se refiera a un tratamiento exclusivo, en condiciones especiales o exigiendo menos requisitos que los que exijan en general. Tampoco podrán efectuar dichas prestaciones en favor de los empleados del donante, o de las entidades relacionadas directa o indirectamente con el donante, de sus directores, o del cónyuge, o del conviviente civil o los parientes hasta el segundo grado de consanguinidad o por afinidad, de todos éstos, ya sea directamente o a través de entidades relacionadas en los términos señalados en el artículo 100 de la ley N° 18.045. Esta prohibición regirá durante los doce meses anteriores y los cuarenta y ocho meses posteriores a la fecha en que se efectúe la donación. Se encuentran en esta situación, entre otras, las siguientes prestaciones: constituir garantías, otorgar créditos o similares; constituir cuentas corrientes mercantiles; otorgar becas de estudio, cursos de capacitación u otros; traspasar bienes o prestar servicios financiados con la donación; entregar la comercialización o distribución de tales bienes o servicios, en ambos casos cuando dichos bienes o servicios, o la operación encomendada, formen parte de la actividad económica del donante; efectuar publicidad, más allá de un razonable reconocimiento, cuando ésta signifique beneficios propios de una contraprestación bajo contratos remunerados y realizar cualquier mención en dicha publicidad, salvo el nombre y logo del donante, de los productos o servicios que éste comercializa o presta, o entregar bienes o prestar servicios financiados con las donaciones, cuando signifique beneficios propios de una contraprestación bajo contratos remunerados.
+Artículo 46 I.- Contraprestaciones. Las entidades donatarias no podrán efectuar prestación alguna, directa o indirectamente, en favor de los donantes, ya sea que dicha prestación se refiera a un tratamiento exclusivo, en condiciones especiales o exigiendo menos requisitos que los que exijan en general. Tampoco podrán efectuar dichas prestaciones en favor de los empleados del donante, o de las entidades relacionadas directa o indirectamente con el donante, de sus directores, o del cónyuge, o del conviviente civil o los parientes hasta el segundo grado de consanguinidad o por afinidad, de todos éstos, ya sea directamente o a través de entidades relacionadas en los términos señalados en el artículo 100 de la ley N° 18.045. Esta prohibición regirá durante los doce meses anteriores y los cuarenta y ocho meses posteriores a la fecha en que se efectúe la donación. Se encuentran en esta situación, entre otras, las siguientes prestaciones: constituir garantías, otorgar créditos o similares; constituir cuentas corrientes mercantiles; otorgar becas de estudio, cursos de capacitación u otros; traspasar bienes o prestar servicios financiados con la donación; entregar la comercialización o distribución de tales bienes o servicios, en ambos casos cuando dichos bienes o servicios, o la operación encomendada, formen parte de la actividad económica del donante; efectuar publicidad, más allá de un razonable reconocimiento, cuando ésta signifique beneficios propios de una contraprestación bajo contratos remunerados y realizar cualquier mención en dicha publicidad, salvo el nombre y logo del donante, de los productos o servicios que éste comercializa o presta, o entregar bienes o prestar servicios financiados con las donaciones, cuando signifique beneficios propios de una contraprestación bajo contratos remunerados.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 Con todo, lo dispuesto en este artículo no se aplicará cuando las prestaciones efectuadas por las donatarias en favor del donante o sus relacionados de acuerdo a lo dispuesto en el número 17 del artículo 8 del Código Tributario, tengan un valor que no supere el 10 por ciento del monto donado, con un máximo de 50 Unidades Tributarias Mensuales en el año según su valor al mes de cierre del ejercicio respectivo, considerando para este efecto los valores corrientes en plaza de los respectivos bienes o servicios que reciba el donante con ocasión de la contraprestación.
 El incumplimiento de la prohibición de este artículo hará perder el beneficio tributario obtenido al donante y a la entidad donataria, debiendo restituir aquella parte del impuesto a la renta o a las donaciones, respectivamente, que hubiere dejado de pagar, con los recargos y sanciones pecuniarias que correspondan de acuerdo al Código Tributario. Para este efecto, se considerará que el impuesto se encuentra en mora desde el término del período de pago correspondiente al año tributario en que debió haberse pagado el impuesto respectivo de no mediar el beneficio tributario.
 El donante y la donataria serán sancionados con una multa del cincuenta por ciento al trescientos por ciento del impuesto que el donante hubiere dejado de pagar con motivo de la donación. La aplicación de esta sanción se sujetará al procedimiento establecido en el número 2° del artículo 165 del Código Tributario. Asimismo, resultará aplicable a las donaciones establecidas en este Título lo dispuesto en el numeral 24 del artículo 97 del Código Tributario.
 Lo dispuesto en este artículo no obsta a la aplicación de las demás sanciones que procedan tanto para el donante como el donatario en conformidad al Código Tributario.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 J.- Otras prohibiciones. Las donatarias y sus relacionadas no podrán remunerar los servicios que les presten sus integrantes, asociados, directores, ejecutivos o del cónyuge, conviviente civil o parientes hasta el segundo grado de consanguinidad o por afinidad de las personas mencionadas, a valores superiores a los normales de mercado o de los que normalmente se cobren en convenciones de similar naturaleza, considerando las circunstancias en que se realiza la operación. En la celebración o autorización del acto o contrato respectivo deberá abstenerse de participar el integrante, asociado, director o ejecutivo que contrata con la entidad donataria, o sus relacionados en los términos expuestos en este artículo. Cualquier otro beneficio económico obtenido por las personas indicadas deberá cumplir con los requisitos y condiciones expuestas. Asimismo, las donatarias deberán cumplir con la obligación establecida en el artículo 551-1 del Código Civil.
+Artículo 46 J.- Otras prohibiciones. Las donatarias y sus relacionadas no podrán remunerar los servicios que les presten sus integrantes, asociados, directores, ejecutivos o del cónyuge, conviviente civil o parientes hasta el segundo grado de consanguinidad o por afinidad de las personas mencionadas, a valores superiores a los normales de mercado o de los que normalmente se cobren en convenciones de similar naturaleza, considerando las circunstancias en que se realiza la operación. En la celebración o autorización del acto o contrato respectivo deberá abstenerse de participar el integrante, asociado, director o ejecutivo que contrata con la entidad donataria, o sus relacionados en los términos expuestos en este artículo. Cualquier otro beneficio económico obtenido por las personas indicadas deberá cumplir con los requisitos y condiciones expuestas. Asimismo, las donatarias deberán cumplir con la obligación establecida en el artículo 551-1 del Código Civil.
 
-A Ley 21440
-Art. 1
-D.O. 12.04.2022 rtículo 46 K.- Fiscalización. La fiscalización de lo dispuesto en este Título corresponderá a la Secretaría Técnica, sin perjuicio de las facultades legales que le corresponden al Servicio de Impuestos Internos en lo relativo a la fiscalización de las materias tributarias propias de su competencia que digan relación con los artículos 46 B, 46 C, 46 E, 46 I y 46 J y con los números 1, 4 y 5 del artículo 46 H.
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
+
+Artículo 46 K.- Fiscalización. La fiscalización de lo dispuesto en este Título corresponderá a la Secretaría Técnica, sin perjuicio de las facultades legales que le corresponden al Servicio de Impuestos Internos en lo relativo a la fiscalización de las materias tributarias propias de su competencia que digan relación con los artículos 46 B, 46 C, 46 E, 46 I y 46 J y con los números 1, 4 y 5 del artículo 46 H.
+
+[Nota marginal LeyChile: Ley 21440 Art. 1 D.O. 12.04.2022]
 Para llevar a cabo la fiscalización, la Secretaría Técnica podrá solicitar a las entidades inscritas en el registro la información que estime necesaria para verificar el cumplimiento de las obligaciones de este Título.
 El Servicio de Impuestos Internos deberá comunicar a la Secretaría Técnica, en la forma y plazo que determine mediante resolución, el incumplimiento que detecte de las obligaciones establecidas en este Título en el ejercicio de sus facultades de fiscalización.
 
