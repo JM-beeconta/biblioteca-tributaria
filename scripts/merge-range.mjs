@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { carryCoverage } from '../lib/coverage.mjs';
 import { loadDocuments, mergeDocuments, selectRangeReplacement, writeLibraryData } from '../lib/store.mjs';
 
 const ROOT = process.cwd();
@@ -75,7 +76,10 @@ const sameCampaign = !campaign || status.campaign === campaign;
 const completed = [...new Set([...(sameCampaign ? status.completed_ranges ?? [] : []), range])];
 const documents = mergedDocuments;
 
+const previousMeta = await readJson(path.join(ROOT, 'data', 'meta.json'), {});
+const exportStats = range === 'BCN' ? await readJson(path.join(input, 'stats.json'), null) : null;
 await writeLibraryData(ROOT, documents, {
+  ...carryCoverage(previousMeta, exportStats),
   mode: `backfill:${range}`,
   last_scrape_at: now,
   touched_documents: incoming.length,

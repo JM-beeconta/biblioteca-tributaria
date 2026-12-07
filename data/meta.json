@@ -92,5 +92,84 @@
   "mode": "backfill:BCN",
   "last_scrape_at": "2026-12-07T19:19:49.437Z",
   "touched_documents": 1974,
-  "backfill_status": "completed"
+  "backfill_status": "completed",
+  "bcn_coverage": {
+    "base": [
+      {
+        "code": "LIR",
+        "ok": true,
+        "future_versions": [
+          "2027-01-01",
+          "2029-01-01"
+        ],
+        "future_stored": [
+          "2027-01-01",
+          "2029-01-01"
+        ]
+      },
+      {
+        "code": "LIVS",
+        "ok": true,
+        "future_versions": [
+          "2222-02-02"
+        ],
+        "future_stored": [
+          "2222-02-02"
+        ]
+      },
+      {
+        "code": "CT",
+        "ok": true,
+        "future_versions": [],
+        "future_stored": []
+      },
+      {
+        "code": "LTE",
+        "ok": true,
+        "future_versions": [],
+        "future_stored": []
+      },
+      {
+        "code": "LIHD",
+        "ok": true,
+        "future_versions": [],
+        "future_stored": []
+      },
+      {
+        "code": "RIVA",
+        "ok": true,
+        "future_versions": [],
+        "future_stored": []
+      },
+      {
+        "code": "LRM",
+        "ok": true,
+        "future_versions": [
+          "2027-01-01",
+          "2222-02-02"
+        ],
+        "future_stored": [
+          "2027-01-01",
+          "2222-02-02"
+        ]
+      }
+    ],
+    "modifiers_expected": 127,
+    "modifiers_stored": 126,
+    "missing": [
+      {
+        "idNorma": 150681,
+        "label": "Decreto 408"
+      }
+    ],
+    "listing_errors": [],
+    "unavailable_in_leychile": [
+      {
+        "modifies": "LTE",
+        "label": "Decreto 1344 EXENTO"
+      }
+    ]
+  },
+  "bcn_coverage_checked_at": "2026-12-07T03:44:28.385Z",
+  "bcn_coverage_scope": "historical_snapshot_before_repair"
 }

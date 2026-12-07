@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { carryCoverage } from '../lib/coverage.mjs';
 import { crawlBcn } from '../lib/bcn.mjs';
 import { crawlSii } from '../lib/sii.mjs';
 import { markdownDocument } from '../lib/utils.mjs';
@@ -69,7 +70,7 @@ console.log(`Documentos nuevos o modificados: ${changed.size}`);
 let previousMeta = {};
 try { previousMeta = JSON.parse(await fs.readFile(path.join(ROOT, 'data', 'meta.json'), 'utf8')); } catch {}
 const coverage = bcnCoverage ?? previousMeta.bcn_coverage ?? null;
-const coverageChanged = JSON.stringify(coverage) !== JSON.stringify(previousMeta.bcn_coverage ?? null);
+const coverageChanged = JSON.stringify(coverage) !== JSON.stringify(previousMeta.bcn_coverage ?? null) || Boolean(bcnCoverage && previousMeta.bcn_coverage_scope !== 'base_and_modifiers');
 
 // Sin novedades no se escribe nada: así el workflow no hace commit ni redespliega el sitio.
 if (!changed.size && !coverageChanged && documents.length === existing.length) {
@@ -81,6 +82,6 @@ if (!changed.size && !coverageChanged && documents.length === existing.length) {
     touched_documents: touched.size,
     changed_documents: changed.size,
     last_scrape_at: new Date().toISOString(),
-    ...(coverage ? { bcn_coverage: coverage } : {}),
+    ...carryCoverage(previousMeta, bcnCoverage ? { bcn_coverage: bcnCoverage, generated_at: new Date().toISOString() } : null),
   });
 }

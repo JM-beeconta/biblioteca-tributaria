@@ -75,6 +75,9 @@ jobs:
           NODE
           du -sh dist
 
+      - name: Validar fichas prioritarias e integridad
+        run: node scripts/verify-priority.mjs
+
       - uses: actions/configure-pages@v5
 
       - name: Subir artefacto de GitHub Pages
@@ -93,6 +96,17 @@ jobs:
       - name: Publicar GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar fichas prioritarias publicadas
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: node scripts/verify-priority.mjs
 
       - name: Verificar corpus publicado
         env:
