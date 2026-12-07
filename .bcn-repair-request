@@ -1,4 +1,5 @@
 {
-  "status": "completed",
-  "updated_at": "2026-08-22T18:37:07.921Z"
+  "status": "requested",
+  "requested_at": "2026-12-07",
+  "reason": "PR #38: normas de donaciones y reconstrucción de encabezados"
 }
