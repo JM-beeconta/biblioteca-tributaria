@@ -36,6 +36,7 @@ const normalize = (s = '') => s
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
   .toLowerCase()
+  .replace(/(?<=\d)\.(?=\d{3}\b)/g, '')
   .replace(/\barticulo\b/g, 'art')
   .replace(/\bn[°ºo]\b/g, 'n')
   .replace(/[^a-z0-9ñ]+/g, ' ')
