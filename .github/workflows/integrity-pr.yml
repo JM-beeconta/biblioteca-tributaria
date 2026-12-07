@@ -1,0 +1,23 @@
+name: Validar integridad normativa
+on:
+  pull_request:
+    paths:
+      - 'lib/**'
+      - 'scripts/**'
+      - 'site/**'
+      - 'tests/**'
+      - '.github/workflows/integrity-pr.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm run build
+      - run: node -e "const r=require('./dist/data/integrity.json'); if(!Array.isArray(r.required)||r.required.length<6)process.exit(1); console.log(JSON.stringify(r.required,null,2))"
