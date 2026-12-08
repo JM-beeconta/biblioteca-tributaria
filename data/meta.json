@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:55:29.045Z",
+  "generated_at": "2026-12-08T22:12:34.768Z",
   "total_documents": 19128,
   "by_source": {
     "BCN": 5525,
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1018,
+  "touched_documents": 5651,
   "changed_documents": 2,
-  "last_scrape_at": "2026-12-08T07:55:28.114Z",
+  "last_scrape_at": "2026-12-08T22:12:33.884Z",
   "bcn_coverage": {
     "base": [
       {
@@ -199,13 +199,8 @@
     "modifiers_checked": true,
     "history_checked": false,
     "modifiers_expected": 132,
-    "modifiers_stored": 131,
-    "missing": [
-      {
-        "idNorma": 1014867,
-        "label": "Decreto 573 EXENTO"
-      }
-    ],
+    "modifiers_stored": 132,
+    "missing": [],
     "listing_errors": [],
     "unavailable_in_leychile": [
       {
@@ -214,6 +209,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-08T00:09:39.238Z",
+  "bcn_coverage_checked_at": "2026-12-08T22:12:33.884Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
