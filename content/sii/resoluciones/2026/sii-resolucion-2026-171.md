@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Viña del Mar. Fuente: Subdirección de Avaluaciones
+: Subdirección de Avaluaciones Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Viña del Mar. Fuente: Subdirección de Avaluaciones
 
 ## Referencias detectadas
 

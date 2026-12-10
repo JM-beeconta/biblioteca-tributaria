@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T07:05:47.790Z",
-  "total_documents": 19128,
+  "generated_at": "2026-12-10T01:12:21.762Z",
+  "total_documents": 19131,
   "by_source": {
     "BCN": 5525,
-    "SII": 13603
+    "SII": 13606
   },
   "by_type": {
     "articulo": 4967,
     "norma": 558,
-    "circular": 3763,
-    "resolucion": 2040,
-    "oficio": 7800
+    "oficio": 7802,
+    "resolucion": 2041,
+    "circular": 3763
   },
   "by_year": {
     "1965": 100,
@@ -66,7 +66,7 @@
     "2023": 697,
     "2024": 470,
     "2025": 642,
-    "2026": 1207,
+    "2026": 1210,
     "2027": 259,
     "2029": 164,
     "sin-fecha": 202
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1018,
-  "changed_documents": 2,
-  "last_scrape_at": "2026-12-09T07:05:47.014Z",
+  "touched_documents": 5600,
+  "changed_documents": 212,
+  "last_scrape_at": "2026-12-10T01:12:20.932Z",
   "bcn_coverage": {
     "base": [
       {
@@ -199,8 +199,13 @@
     "modifiers_checked": true,
     "history_checked": false,
     "modifiers_expected": 132,
-    "modifiers_stored": 132,
-    "missing": [],
+    "modifiers_stored": 131,
+    "missing": [
+      {
+        "idNorma": 1010668,
+        "label": "Ley 20416"
+      }
+    ],
     "listing_errors": [],
     "unavailable_in_leychile": [
       {
@@ -209,6 +214,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-08T22:12:33.884Z",
+  "bcn_coverage_checked_at": "2026-12-10T01:12:20.932Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
