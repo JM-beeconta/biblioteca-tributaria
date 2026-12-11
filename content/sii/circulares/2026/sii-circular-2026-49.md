@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Imparte instrucciones sobre las modificaciones introducidas por la Ley N° 21.850 a los artículos 107 y 17, N° 6, ambos de la Ley sobre Impuesto a la Renta. Deja sin efecto las Circulares N° 39 de 2022 y N° 31 de 2023 en la forma que se indica. Modifica la Circular N° 44 de 2016. Fuente: Subdirección Normativa
+Fuente: Subdirección Normativa Imparte instrucciones sobre las modificaciones introducidas por la Ley N° 21.850 a los artículos 107 y 17, N° 6, ambos de la Ley sobre Impuesto a la Renta. Deja sin efecto las Circulares N° 39 de 2022 y N° 31 de 2023 en la forma que se indica. Modifica la Circular N° 44 de 2016. Fuente: Subdirección Normativa
 
 ## Referencias detectadas
 
