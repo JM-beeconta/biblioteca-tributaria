@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Fija procedimiento para declaración jurada anual sobre vivienda principal y determinación de la exención de impuesto territorial Fuente: Subdirección de Avaluaciones
+dirección Fiscalización Fija procedimiento para declaración jurada anual sobre vivienda principal y determinación de la exención de impuesto territorial Fuente: Subdirección de Avaluaciones
 
 ## Referencias detectadas
 
