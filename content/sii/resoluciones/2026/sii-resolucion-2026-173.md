@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Establece forma de imputación de débitos y créditos fiscales por impuesto específico al petróleo diesel conforme al artículo 1° bis de la ley n° 20.765 y define procedimiento transitorio especial de rectificación de declaraciones mensuales de impuesto conforme a lo dispuesto en el artículo tercero transitorio de la ley 21.857. Fuente: Subdirección Fiscalización
+dirección Fiscalización Establece forma de imputación de débitos y créditos fiscales por impuesto específico al petróleo diesel conforme al artículo 1° bis de la ley n° 20.765 y define procedimiento transitorio especial de rectificación de declaraciones mensuales de impuesto conforme a lo dispuesto en el artículo tercero transitorio de la ley 21.857. Fuente: Subdirección Fiscalización
 
 ## Referencias detectadas
 
