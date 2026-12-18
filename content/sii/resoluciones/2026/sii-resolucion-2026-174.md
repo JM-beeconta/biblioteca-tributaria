@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Fija nómina “contribuyentes IVA SD afectos a cambio de sujeto” a que se refiere la resolución ex. Sii n° 46 de 2022, respecto de cuyos servicios se retendrá el impuesto al valor agregado conforme al inciso 7° del artículo 3° de la ley sobre impuesto a las ventas y servicios. Fuente: Subdirección Fiscalización
+dirección Fiscalización Fija nómina “contribuyentes IVA SD afectos a cambio de sujeto” a que se refiere la resolución ex. Sii n° 46 de 2022, respecto de cuyos servicios se retendrá el impuesto al valor agregado conforme al inciso 7° del artículo 3° de la ley sobre impuesto a las ventas y servicios. Fuente: Subdirección Fiscalización
 
 ## Referencias detectadas
 
