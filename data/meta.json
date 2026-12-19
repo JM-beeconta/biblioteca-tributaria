@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:34:41.316Z",
+  "generated_at": "2026-12-19T15:41:24.854Z",
   "total_documents": 19139,
   "by_source": {
     "BCN": 5525,
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1029,
-  "changed_documents": 2,
-  "last_scrape_at": "2026-12-19T01:34:40.447Z",
+  "touched_documents": 5662,
+  "changed_documents": 188,
+  "last_scrape_at": "2026-12-19T15:41:23.978Z",
   "bcn_coverage": {
     "base": [
       {
@@ -209,6 +209,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-18T16:34:02.505Z",
+  "bcn_coverage_checked_at": "2026-12-19T15:41:23.978Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
