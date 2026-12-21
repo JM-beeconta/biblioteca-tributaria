@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Fija nóminas de agentes retenedores y de contribuyentes sujetos a retención, conforme a resolución ex. Sii n° 42 de 2018, que dispuso el cambio de sujeto para el cumplimiento de iva. Fuente: Subdirección Fiscalización
+n de Asistencia al Contribuyente Fija nóminas de agentes retenedores y de contribuyentes sujetos a retención, conforme a resolución ex. Sii n° 42 de 2018, que dispuso el cambio de sujeto para el cumplimiento de iva. Fuente: Subdirección Fiscalización
 
 ## Referencias detectadas
 
