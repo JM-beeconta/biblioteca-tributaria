@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T03:32:42.434Z",
-  "total_documents": 19143,
+  "generated_at": "2026-12-22T17:50:03.612Z",
+  "total_documents": 19144,
   "by_source": {
-    "BCN": 5525,
+    "BCN": 5526,
     "SII": 13618
   },
   "by_type": {
     "articulo": 4967,
-    "norma": 558,
+    "norma": 559,
     "resolucion": 2048,
     "circular": 3766,
     "oficio": 7804
@@ -66,7 +66,7 @@
     "2023": 697,
     "2024": 470,
     "2025": 642,
-    "2026": 1222,
+    "2026": 1223,
     "2027": 259,
     "2029": 164,
     "sin-fecha": 202
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1033,
-  "changed_documents": 2,
-  "last_scrape_at": "2026-12-22T03:32:41.675Z",
+  "touched_documents": 5664,
+  "changed_documents": 243,
+  "last_scrape_at": "2026-12-22T17:50:02.663Z",
   "bcn_coverage": {
     "base": [
       {
@@ -199,13 +199,8 @@
     "modifiers_checked": true,
     "history_checked": false,
     "modifiers_expected": 132,
-    "modifiers_stored": 131,
-    "missing": [
-      {
-        "idNorma": 217491,
-        "label": "Ley 19914"
-      }
-    ],
+    "modifiers_stored": 132,
+    "missing": [],
     "listing_errors": [],
     "unavailable_in_leychile": [
       {
@@ -214,6 +209,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-21T20:05:48.419Z",
+  "bcn_coverage_checked_at": "2026-12-22T17:50:02.663Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }

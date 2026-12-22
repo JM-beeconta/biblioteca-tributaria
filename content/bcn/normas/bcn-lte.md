@@ -7,7 +7,7 @@
 - Fecha: N/A
 - Categoría: Timbres y Estampillas
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=7137
-- Hash SHA-256: eebc5f31d3fe84a203f91e103ae97236bb8a99bef5d2f3feb392e42d05a39af8
+- Hash SHA-256: ebe4f03b5a3df1707e96f0d8892f9f5a449fd12214df851e7e0b4be09ce3eaf7
 
 ## Resumen
 
@@ -36,10 +36,10 @@ De los documentos gravados
 
 Artículo 1°.- Grávase con el impuesto que se indica las siguientes actuaciones y documentos que den cuenta de los actos jurídicos, contratos y otras convenciones que se señalan:
 
-1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.459 Decreto 12,
+1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.606 Decreto 174 EXENTO,
 HACIENDA
 N° 2
-D.O. 30.01.2026 y con un máximo de una unidad tributaria mensual.
+D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual.
 
 2) DEROGADO. LEY 17990
 Art. 1° a)
@@ -136,10 +136,10 @@ ARTICULO 4º.
 INCISO PRIMERO DEROGADO LEY 17990
 Art. 1º a)
 
-Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.459 Decreto 12,
+Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.606 Decreto 174 EXENTO,
 HACIENDA
 N° 2
-D.O. 30.01.2026 y con un máximo de una unidad tributaria mensual.
+D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual.
 
 Título II
 De la base imponible

@@ -7,11 +7,11 @@
 - Fecha: N/A
 - Categoría: Timbres y Estampillas
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=7137
-- Hash SHA-256: 9a975bc734ec6382f31d55ec3d9fe6ac74e8de9c55bd43245cb90be23cb15266
+- Hash SHA-256: 9040b6494395bde1c4825d378c3aff4c5316a555614fb24daca9a9916149511c
 
 ## Resumen
 
-ARTICULO 4º. INCISO PRIMERO DEROGADO LEY 17990 Art. 1º a) Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.459 Decreto 12, HACIENDA N° 2 D.O. 30.01.2026 y con un máximo de una unidad tributaria mensual. Título II De la base imponible
+ARTICULO 4º. INCISO PRIMERO DEROGADO LEY 17990 Art. 1º a) Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.606 Decreto 174 EXENTO, HACIENDA N° 2 D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual. Título II De la base imponible
 
 ## Referencias detectadas
 
@@ -23,10 +23,10 @@ ARTICULO 4º.
 INCISO PRIMERO DEROGADO LEY 17990
 Art. 1º a)
 
-Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.459 Decreto 12,
+Las actas de protesto de cambio y pagarés a la orden estarán afectos únicamente a un impuesto de un 1% sobre su monto con un mínimo de $5.606 Decreto 174 EXENTO,
 HACIENDA
 N° 2
-D.O. 30.01.2026 y con un máximo de una unidad tributaria mensual.
+D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual.
 
 Título II
 De la base imponible
