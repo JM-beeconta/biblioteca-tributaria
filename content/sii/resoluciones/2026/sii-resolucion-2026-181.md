@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Modificase la resolución ex. SII N°179 de 2025, que crea el registro de ferias libres. Deja sin efecto la resolución ex. N°79 de 2026. Fuente: Subdirección de Asistencia al Contribuyente
+nte: Subdirección Avaluaciones Modificase la resolución ex. SII N°179 de 2025, que crea el registro de ferias libres. Deja sin efecto la resolución ex. N°79 de 2026. Fuente: Subdirección de Asistencia al Contribuyente
 
 ## Referencias detectadas
 
