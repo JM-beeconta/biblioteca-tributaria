@@ -7,7 +7,7 @@
 - Fecha: 2026-12-22
 - Categoría: Resoluciones
 - Fuente oficial: https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso182.pdf
-- Hash SHA-256: af528d8c2f393ac06674d2f03a58b4e6a91fd32fe6b765dbaed884e5c9c66ebe
+- Hash SHA-256: 4cc4352bca181c55ea68e827966240b618c0a3489fee653fb75892d28e5c5ae6
 
 ## Resumen
 

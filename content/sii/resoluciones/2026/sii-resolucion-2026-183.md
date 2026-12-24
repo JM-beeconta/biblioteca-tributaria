@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Prorroga vigencia de modalidad de teletrabajo y de los convenios de aceptación y desempeño 2026, en el servicio de impuestos internos. Fuente: Subdirección Desarrollo de las Personas
+cción de Fiscalización. Prorroga vigencia de modalidad de teletrabajo y de los convenios de aceptación y desempeño 2026, en el servicio de impuestos internos. Fuente: Subdirección Desarrollo de las Personas
 
 ## Referencias detectadas
 
