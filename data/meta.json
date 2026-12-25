@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:48:16.452Z",
+  "generated_at": "2026-12-25T17:31:47.029Z",
   "total_documents": 19188,
   "by_source": {
     "BCN": 5561,
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1042,
+  "touched_documents": 5699,
   "changed_documents": 2,
-  "last_scrape_at": "2026-12-25T02:48:15.567Z",
+  "last_scrape_at": "2026-12-25T17:31:45.993Z",
   "bcn_coverage": {
     "base": [
       {
@@ -203,8 +203,13 @@
     "modifiers_checked": true,
     "history_checked": false,
     "modifiers_expected": 133,
-    "modifiers_stored": 133,
-    "missing": [],
+    "modifiers_stored": 132,
+    "missing": [
+      {
+        "idNorma": 204930,
+        "label": "Ley 19840"
+      }
+    ],
     "listing_errors": [],
     "unavailable_in_leychile": [
       {
@@ -213,6 +218,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-24T17:32:57.536Z",
+  "bcn_coverage_checked_at": "2026-12-25T17:31:45.993Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
