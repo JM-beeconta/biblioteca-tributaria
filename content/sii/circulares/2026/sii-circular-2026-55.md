@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Imparte instrucciones sobre el sistema de declaración voluntaria y extraordinaria para el pago del impuesto único y sustitutivo establecido en el artículo tercero transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
+: Subdirección Jurídica Imparte instrucciones sobre el sistema de declaración voluntaria y extraordinaria para el pago del impuesto único y sustitutivo establecido en el artículo tercero transitorio de la Ley N° 21.850. Fuente: Subdirección Normativa
 
 ## Referencias detectadas
 
