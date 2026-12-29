@@ -7,11 +7,11 @@
 - Fecha: 2026-12-28
 - Categoría: Resoluciones
 - Fuente oficial: https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso187.pdf
-- Hash SHA-256: 66147c26241d36721460a492777390644ff0153b8e58445d0d132e861e702c08
+- Hash SHA-256: bc037fb1985305507c0047555fdb91df2975f12d18e0048ab48b9179c9663cb4
 
 ## Resumen
 
-Fija definiciones técnicas y valores de terrenos y construcciones para el reavalúo de los bienes raíces de la segunda serie no agrícola. Fuente: Subdirección Avaluaciones
+n de Asistencia al Contribuyente Fija definiciones técnicas y valores de terrenos y construcciones para el reavalúo de los bienes raíces de la segunda serie no agrícola. Fuente: Subdirección Avaluaciones
 
 ## Referencias detectadas
 
