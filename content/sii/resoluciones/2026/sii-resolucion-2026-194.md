@@ -11,7 +11,7 @@
 
 ## Resumen
 
-Deniega solicitud de reconsideración de la resolución ex. Sii n° 125, de 2026, y nueva solicitud de acceso a la interfaz de programación de aplicaciones (api) inicio de actividades, presentadas por pomelo tech chile s.a., rut n° 76.627.434-k Fuente: Subdirección de Asistencia al Contribuyente
+ubdireccion de grandes contribuyentes Deniega solicitud de reconsideración de la resolución ex. Sii n° 125, de 2026, y nueva solicitud de acceso a la interfaz de programación de aplicaciones (api) inicio de actividades, presentadas por pomelo tech chile s.a., rut n° 76.627.434-k Fuente: Subdirección de Asistencia al Contribuyente
 
 ## Referencias detectadas
 

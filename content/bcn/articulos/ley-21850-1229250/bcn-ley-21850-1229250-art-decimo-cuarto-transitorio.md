@@ -7,11 +7,11 @@
 - Fecha: 2026-10-17
 - Categoría: Leyes modificatorias
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=1229250
-- Hash SHA-256: ad85f29bd23c87247a8c94f5d507f6ba117ded4f83982b13e2f053e39a278916
+- Hash SHA-256: 70ec77925adbe7fd150c3ed1a96abbf02196edf740c85659f015ab4521a6eaac
 
 ## Resumen
 
-Artículo décimo cuarto transitorio.- El procedimiento señalado en los artículos 12 y 13 de esta ley solo tendrá lugar respecto de las Resoluciones de Calificación Ambiental que hayan sido otorgadas y anuladas desde la publicación de los reglamentos a que se refiere el artículo décimo tercero transitorio.
+Artículo décimo cuarto transitorio.- Suprimido Ley 21866 Art. 87 N° 3 D.O. 24.12.2026 .
 
 ## Referencias detectadas
 
@@ -19,4 +19,6 @@ Artículo décimo cuarto transitorio.- El procedimiento señalado en los artícu
 
 ## Texto extraído
 
-Artículo décimo cuarto transitorio.- El procedimiento señalado en los artículos 12 y 13 de esta ley solo tendrá lugar respecto de las Resoluciones de Calificación Ambiental que hayan sido otorgadas y anuladas desde la publicación de los reglamentos a que se refiere el artículo décimo tercero transitorio.
+Artículo décimo cuarto transitorio.- Suprimido Ley 21866
+Art. 87 N° 3
+D.O. 24.12.2026 .

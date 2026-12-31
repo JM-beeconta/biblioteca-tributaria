@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T03:00:10.367Z",
-  "total_documents": 19198,
+  "generated_at": "2026-12-31T18:12:10.050Z",
+  "total_documents": 19345,
   "by_source": {
-    "BCN": 5561,
-    "SII": 13637
+    "BCN": 5706,
+    "SII": 13639
   },
   "by_type": {
-    "articulo": 5000,
-    "norma": 561,
-    "resolucion": 2063,
+    "articulo": 5144,
+    "norma": 562,
+    "resolucion": 2065,
     "circular": 3770,
     "oficio": 7804
   },
@@ -66,7 +66,7 @@
     "2023": 697,
     "2024": 470,
     "2025": 642,
-    "2026": 1243,
+    "2026": 1390,
     "2027": 293,
     "2029": 164,
     "sin-fecha": 202
@@ -94,9 +94,9 @@
     2026,
     2025
   ],
-  "touched_documents": 1052,
-  "changed_documents": 2,
-  "last_scrape_at": "2026-12-31T03:00:09.312Z",
+  "touched_documents": 5865,
+  "changed_documents": 529,
+  "last_scrape_at": "2026-12-31T18:12:09.075Z",
   "bcn_coverage": {
     "base": [
       {
@@ -202,8 +202,8 @@
     ],
     "modifiers_checked": true,
     "history_checked": false,
-    "modifiers_expected": 133,
-    "modifiers_stored": 133,
+    "modifiers_expected": 134,
+    "modifiers_stored": 134,
     "missing": [],
     "listing_errors": [],
     "unavailable_in_leychile": [
@@ -213,6 +213,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-30T17:56:57.148Z",
+  "bcn_coverage_checked_at": "2026-12-31T18:12:09.075Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
