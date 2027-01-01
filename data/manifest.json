@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T02:54:20.324Z",
-  "total_documents": 19345,
+  "generated_at": "2027-01-01T18:26:06.608Z",
+  "total_documents": 19347,
   "by_source": {
-    "BCN": 5706,
+    "BCN": 5708,
     "SII": 13639
   },
   "by_type": {
-    "articulo": 5144,
+    "articulo": 5146,
     "norma": 562,
     "resolucion": 2065,
     "circular": 3770,
@@ -14,7 +14,7 @@
   },
   "by_year": {
     "1965": 100,
-    "1974": 612,
+    "1974": 613,
     "1975": 152,
     "1976": 159,
     "1977": 270,
@@ -36,7 +36,7 @@
     "1993": 81,
     "1994": 135,
     "1995": 214,
-    "1996": 361,
+    "1996": 362,
     "1997": 232,
     "1998": 321,
     "1999": 218,
@@ -86,7 +86,7 @@
       "name": "bcn.json",
       "path": "data/index/bcn.json",
       "relations_path": "data/relations/bcn.json",
-      "count": 5706,
+      "count": 5708,
       "source": "BCN",
       "year": null
     },

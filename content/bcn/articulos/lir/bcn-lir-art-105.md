@@ -7,7 +7,7 @@
 - Fecha: N/A
 - Categoría: Renta
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=6368
-- Hash SHA-256: 04dd4fc7bae29bbd793a8674df7f5827c38dc4116cfeba07d1fcf7535b520daf
+- Hash SHA-256: bac354a188cfad7cde0151b25d2229a9b5ae5ce3a79543c5df891fca9cfbc468
 
 ## Resumen
 
@@ -42,7 +42,9 @@ D.O. 13.08.2010 ARTICULO 107°.- El mayor valor obtenido en la enajenación o re
 
 No obstante lo dispuesto en el Ley 21420
 Art. 1 N° 4 b), i
-D.O. 04.02.2022 artículo 17, número 8, se afectará con un impuesto con tasa de 10%, que tendrá el carácter de impuesto único a la renta, el mayor valor obtenido en la enajenación de acciones emitidas por sociedades anónimas abiertas con presencia bursátil, que cumplan con los siguientes requisitos:
+D.O. 04.02.2022 artículo 17, número 8, no constituirá renta Ley 21850
+Art. 8 N° 4 a) i)
+D.O. 17.10.2026 el mayor valor obtenido en la enajenación de acciones emitidas por sociedades anónimas abiertas con presencia bursátil, que cumplan con los siguientes requisitos:
 
 a) La enajenación deberá ser efectuada en: i) una bolsa de valores del país autorizada por la Ley 21420
 Art. 1 N° 4 a)
@@ -50,9 +52,11 @@ D.O. 04.02.2022 Comisión para el Mercado Financiero, o ii) en un proceso de ofe
 
 b) Las acciones deberán haber sido adquiridas en: i) una bolsa de valores del país autorizada por la Comisión para el Mercado Financiero, o ii) en un proceso de oferta pública de adquisición de acciones regida por el Título XXV de la ley Nº 18.045, o iii) en una colocación de acciones de primera emisión, con motivo de la constitución de la sociedad o de un aumento de capital posterior, o iv) con ocasión del canje de valores de oferta pública convertibles en acciones, o v) en un rescate de valores acogido a lo dispuesto en el artículo 109, y
 
-c) En el caso previsto en el literal iii), de la letra b), si las acciones se hubieren adquirido antes de su colocación en bolsa, el mayor valor afecto al Ley 21420
+c) En el caso previsto en el literal iii), de la letra b), si las acciones se hubieren adquirido antes de su colocación en bolsa, el mayor valor Ley 21420
 Art. 1 N° 4 b), ii
-D.O. 04.02.2022 impuesto único será el que se produzca por sobre el valor superior entre el de dicha colocación o el valor de libros que la acción tuviera el día antes de su colocación en bolsa, quedando en consecuencia afecto a los impuestos de esta ley, en la forma dispuesta en el artículo 17, el mayor valor que resulte de comparar el valor de adquisición inicial, debidamente reajustado en la forma dispuesta en dicho artículo, con el valor señalado precedentemente. Para determinar el valor de libros se aplicará lo dispuesto en el artículo 130 del decreto supremo N° 702, de 2011, del Ministerio de Hacienda, que Aprueba el Nuevo Reglamento de Sociedades Anónimas, o el que lo reemplace.
+D.O. 04.02.2022 no constitutivo de renta Ley 21850
+Art. 8 N° 4 a) ii)
+D.O. 17.10.2026 será el que se produzca por sobre el valor superior entre el de dicha colocación o el valor de libros que la acción tuviera el día antes de su colocación en bolsa, quedando en consecuencia afecto a los impuestos de esta ley, en la forma dispuesta en el artículo 17, el mayor valor que resulte de comparar el valor de adquisición inicial, debidamente reajustado en la forma dispuesta en dicho artículo, con el valor señalado precedentemente. Para determinar el valor de libros se aplicará lo dispuesto en el artículo 130 del decreto supremo N° 702, de 2011, del Ministerio de Hacienda, que Aprueba el Nuevo Reglamento de Sociedades Anónimas, o el que lo reemplace.
 
 En el caso previsto en el literal iv), de la letra b) anterior, se considerará como precio de adquisición de las acciones el precio asignado en el canje.
 
@@ -75,10 +79,12 @@ Las administradoras de los fondos deberán certificar anualmente al Servicio de 
 3) Cuotas de fondos mutuos.
 
 3.1) Cuotas de fondos mutuos cuyas inversiones consistan en valores con presencia bursátil.
-
-Se afectará Ley 21420
-Art. 1 N° 4 d), i y ii
-D.O. 04.02.2022 con un impuesto con tasa de 10%, que tendrá el carácter de impuesto único a la renta, el mayor valor obtenido en la enajenación de cuotas de fondos mutuos de la ley Nº 20.712, que cumplan con los siguientes requisitos:
+Ley 21420
+Art. 1 N° 4 d), ii
+D.O. 04.02.2022
+No constituirá renta Ley 21850
+Art. 8 N° 4 b)
+D.O. 17.10.2026 el mayor valor obtenido en la enajenación de cuotas de fondos mutuos de la ley Nº 20.712, que cumplan con los siguientes requisitos:
 
 a) La enajenación deberá ser efectuada: i) en una bolsa de valores del país autorizada por la Comisión para el Mercado Financiero, o ii) mediante el aporte de valores conforme a lo dispuesto en el artículo 109, o iii) mediante el rescate de las cuotas del fondo;
 
@@ -92,9 +98,11 @@ e) La política de inversiones del fondo contenida en su reglamento interno debe
 
 3.2) Cuotas de fondos mutuos con presencia bursátil.
 
-Se Ley 21420
+Ley 21420
 Art. 1 N° 4 e), i
-D.O. 04.02.2022 afectará con un impuesto con tasa de 10%, que tendrá el carácter de impuesto único a la renta, el mayor valor obtenido en la enajenación de cuotas de fondos mutuos de la ley N° 20.712, que tengan presencia bursátil y no puedan acogerse al número 3.1) anterior, siempre que se cumplan los siguientes requisitos:
+D.O. 04.02.2022 No constituirá renta Ley 21850
+Art. 8 N° 4 c)
+D.O. 17.10.2026 el mayor valor obtenido en la enajenación de cuotas de fondos mutuos de la ley N° 20.712, que tengan presencia bursátil y no puedan acogerse al número 3.1) anterior, siempre que se cumplan los siguientes requisitos:
 
 a) La enajenación de las cuotas deberá efectuarse: i) en una bolsa de valores del país autorizada por la Comisión para el Mercado Financiero, o ii) mediante su aporte conforme a lo dispuesto en el artículo 109, o iii) mediante el rescate de las cuotas del fondo cuando se realice en forma de valores conforme a lo dispuesto en el artículo 109;
 
@@ -128,48 +136,31 @@ f) La política de inversiones del fondo contenida en su reglamento interno debe
 Art. TERCERO Nº 9 c)
 D.O. 07.01.2014
 
-También se aplicará lo dispuesto en este artículo, cuando la enajenación se efectúe dentro de los 90 días siguientes a aquél en que el título o valor hubiere perdido presencia bursátil. En este caso el mayor valor obtenido se Ley 21420
+También se aplicará lo dispuesto en este artículo, cuando la enajenación se efectúe dentro de los 90 días siguientes a aquél en que el título o valor hubiere perdido presencia bursátil. En este caso el mayor valor obtenido Ley 21420
 Art. 1 N° 4 f)
-D.O. 04.02.2022 afectará con el impuesto único de tasa 10% sólo hasta el equivalente al precio promedio que el título o valor hubiere tenido en los últimos 90 días en que tuvo presencia bursátil. El exceso sobre dicho valor se gravará con los impuestos de primera categoría, global complementario o adicional, según corresponda. Para que proceda lo anterior, el contribuyente deberá acreditar, cuando el Servicio de Impuestos Internos así lo requiera, con un certificado de una bolsa de valores, tanto la fecha de la pérdida de presencia bursátil de la acción, como el valor promedio señalado.
+D.O. 04.02.2022 no constituirá renta Ley 21850
+Art. 8 N° 4 d)
+D.O. 17.10.2026 sólo hasta el equivalente al precio promedio que el título o valor hubiere tenido en los últimos 90 días en que tuvo presencia bursátil. El exceso sobre dicho valor se gravará con los impuestos de primera categoría, global complementario o adicional, según corresponda. Para que proceda lo anterior, el contribuyente deberá acreditar, cuando el Servicio de Impuestos Internos así lo requiera, con un certificado de una bolsa de valores, tanto la fecha de la pérdida de presencia bursátil de la acción, como el valor promedio señalado.
 
-5) Las pérdidas obtenidas en la enajenación, en bolsa o fuera de ella, de los valores a que se refiere este artículo, solamente serán deducibles de los ingresos derivados Ley 21420
-Art. 1 N° 4 g)
-D.O. 04.02.2022 de la enajenación de valores afectos a la tributación establecida en este artículo, obtenidas por el contribuyente en el mismo ejercicio o en los ejercicios siguientes, en el evento que el contribuyente no registre tales ingresos o éstos sean inferiores a dichas pérdidas. Para estos efectos, las pérdidas se reajustarán de acuerdo con el porcentaje de variación del Índice de Precios al Consumidor en el período comprendido entre el mes anterior al de la enajenación que produjo esas pérdidas y el mes anterior al del cierre del ejercicio que corresponda. En caso de que la pérdida hubiere sido deducida de la base imponible afecta al impuesto de primera categoría, ésta deberá ser agregada en la determinación de la renta líquida imponible, de conformidad con lo dispuesto en la letra e) del número 1 del artículo 33. Con todo, para que proceda esta deducción, las pérdidas deberán acreditarse fehacientemente ante el Servicio de Impuestos Internos.
+5) Las pérdidas obtenidas en la enajenación, en bolsa o fuera de ella, de los valores a que se refiere este artículo, solamente serán deducibles de los ingresos Ley 21850
+Art. 8 N° 4 e)
+D.O. 17.10.2026 no constitutivos de renta del contribuyente.
 
-6) Retención, Ley 21420
-Art. 1 N° 4 h)
-D.O. 04.02.2022 declaración y pago del impuesto.
+6) Suprimido Ley 21850
+Art. 8 N° 4 f)
+D.O. 17.10.2026 .
 
-El adquirente o corredor de bolsa o agente de valores que actúa por cuenta del vendedor sin domicilio ni residencia en Chile deberá retener el monto del impuesto único al momento en que el precio de enajenación sea pagado, remesado, abonado en cuenta o puesto a disposición del enajenante.
-En los casos señalados en el párrafo anterior, la retención se efectuará con la tasa del 10% sobre el mayor valor afecto al impuesto establecido en este artículo, salvo que el adquirente o corredor de bolsa o agente de valores que actúa por cuenta del vendedor sin domicilio ni residencia en Chile, no disponga de información suficiente para efectos de determinar dicho mayor valor, en cuyo caso la retención se practicará con una tasa provisional del 1% sobre el total del precio de enajenación sin deducción alguna.
-Las retenciones practicadas conforme a este artículo se enterarán en arcas fiscales en el plazo establecido en la primera parte del artículo 79. Procederá además lo dispuesto en el artículo 83 y en lo que fuere aplicable el número 4 del artículo 74.
-El monto del impuesto retenido se dará de abono al total del impuesto único que se determine en los resultados obtenidos en las operaciones reguladas por el presente artículo. Para estos efectos, se aplicará al monto retenido lo establecido en el artículo 75.
-Los contribuyentes enajenantes estarán obligados a presentar la declaración anual a que se refiere el artículo 65 y solucionar en dicha oportunidad la diferencia entre las cantidades retenidas y el monto del impuesto aplicable. Si el total de las retenciones practicadas fuere superior al monto del impuesto que efectivamente deba aplicarse en el ejercicio correspondiente, el saldo que resultare a favor del contribuyente le será devuelto según lo establecido en el artículo 97.
-Sin perjuicio de lo señalado en el párrafo anterior, si con la retención declarada y pagada se han solucionado íntegramente los impuestos que afectan al contribuyente conforme a este artículo, este último quedará liberado de presentar la referida declaración anual.
+7) Suprimido Ley 21850
+Art. 8 N° 4 f)
+D.O. 17.10.2026 .
 
-7) Determi Ley 21420
-Art. 1 N° 4 i)
-D.O. 04.02.2022 nación del mayor valor.
+8) Suprimido Ley 21850
+Art. 8 N° 4 f)
+D.O. 17.10.2026 .
 
-Para efectos de determinar el mayor valor afecto al impuesto único con tasa de 10%, los contribuyentes con domicilio o residencia en Chile podrán considerar como valor de adquisición y/o aporte, a su elección:
-
-a) El precio de cierre oficial de los valores respectivos, al 31 de diciembre del año de la adquisición, considerando primero los valores más antiguos según su fecha de adquisición, lo que podrá ser propuesto por el Servicio de Impuestos Internos en la declaración de renta del año tributario que corresponda en virtud de la información que dicho Servicio tenga a su disposición. Dicha propuesta no liberará al contribuyente de complementar, o ajustar la información que corresponda de acuerdo con las normas generales; o
-b) El valor de adquisición y/o aporte conforme a las normas generales establecidas en la Ley sobre Impuesto a la Renta.
-
-Por su parte, los contribuyentes sin domicilio ni residencia en Chile, para efectos de determinar el mayor valor afecto al impuesto único con tasa de 10% deberán considerar el valor de adquisición y/o aporte conforme a la letra b) anterior.
-
-8) Efectos Ley 21420
-Art. 1 N° 4 j)
-D.O. 04.02.2022 del pago del impuesto.
-
-Efectuada la declaración y pago del referido impuesto se entenderá cumplida totalmente la tributación con el impuesto a la renta de las cantidades a que se refiere este artículo, por lo que se deberán anotar como rentas con tributación cumplida en el registro REX o de rentas exentas e ingresos no constitutivos de renta establecido en la letra c) del número 2 de la letra A del artículo 14, y podrán ser retiradas, remesadas o distribuidas conforme a las reglas generales de imputación.
-Deberá incorporarse en el registro señalado en el párrafo anterior el resultado neto de las rentas que fueron afectadas con el impuesto único de tasa 10%, es decir, una vez deducidos los costos, gastos y desembolsos que sean imputables al término del ejercicio, según lo establecido en la letra e) del número 1 del artículo 33.
-
-9) Inver Ley 21420
-Art. 1 N° 4 k)
-D.O. 04.02.2022 sionistas institucionales.
-
-Sin perjuicio de lo anterior, no constituirá renta el mayor valor obtenido por inversionistas institucionales, sea que se encuentren domiciliados o residentes en Chile o en el extranjero, en la enajenación de los instrumentos indicados en este artículo que cumplan con los requisitos en él establecidos. Para estos efectos, debe entenderse por inversionista institucional aquellos a que se refiere la letra e) del artículo 4º bis de la ley Nº 18.045.
+9) Suprimido Ley 21850
+Art. 8 N° 4 f)
+D.O. 17.10.2026 .
 
 Ley 20448
 Art. 6 N° 3

@@ -7,7 +7,7 @@
 - Fecha: N/A
 - Categoría: Renta
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=6368
-- Hash SHA-256: 5bfd96ddb2156f92519e2e4e3c227ae366cca21b17987de5be571ef27eda17f8
+- Hash SHA-256: 9e020719c84dc1de0887791445aadf1c557abb274f9092fa8e1b4e7476e0076a
 
 ## Resumen
 
@@ -49,9 +49,11 @@ Art. 1º Nº 2
 D.O. 25.07.1980 acciones, todo ello representativo de una capitalización equivalente, como así también, la parte de los dividendos que provengan de los ingresos a que se refiere este artículo, sin perjuicio de lo dispuesto en el artículo 29 respecto de los números 25 y 28 del presente artículo.
 Las acciones Ley 21210
 Art. segundo N° 9 b)
-D.O. 24.02.2020 totalmente liberadas a que refiere el párrafo anterior, no tendrán valor de adquisición en su futura enajenación y el mayor valor obtenido en la misma no se beneficiará con la Ley 21420
+D.O. 24.02.2020 totalmente liberadas a que refiere el párrafo anterior, no tendrán valor de adquisición en su futura enajenación y el mayor valor obtenido en la misma no se beneficiará Ley 21420
 Art. 1 N° 1
-D.O. 04.02.2022 tributación contemplada en el artículo 107. Tratándose de acciones parcialmente liberadas o de acciones que aumentaron su valor nominal, no formará parte del valor de adquisición de las mismas aquella parte liberada o aquella en que aumentó su valor nominal, respectivamente, no siendo procedente en dicha parte la tributación contemplada en el artículo 107 respecto del mayor valor obtenido en su enajenación.
+D.O. 04.02.2022 del ingreso no renta contemplado Ley 21850
+Art. 8 N° 2
+D.O. 17.10.2026 en el artículo 107. Tratándose de acciones parcialmente liberadas o de acciones que aumentaron su valor nominal, no formará parte del valor de adquisición de las mismas aquella parte liberada o aquella en que aumentó su valor nominal, respectivamente, no siendo procedente en dicha parte el beneficio del ingreso no renta contemplado en el artículo 107 respecto del mayor valor obtenido en su enajenación.
 7°.- Las Ley 21210
 Art. segundo N° 9 c)
 D.O. 24.02.2020 devoluciones de capital, hasta el valor de aporte o de adquisición de su participación, y sus reajustes, siempre que no correspondan a utilidades capitalizadas que deban pagar los impuestos de esta ley. Las sumas retiradas, remesadas o distribuidas por estos conceptos se imputarán y afectarán con los impuestos de primera categoría, global complementario o adicional, según corresponda, en la forma dispuesta por el artículo 14 Ley 20780

@@ -7,7 +7,7 @@
 - Fecha: N/A
 - Categoría: Renta
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=6368
-- Hash SHA-256: 6291669c3ce02912aee7fc0111d516c729dc9a6f25a439a8d3f36549e2c41174
+- Hash SHA-256: c255f9b47f355550f6eee24d4d9377b413d5c4306f9594019cf4e1ef37108ee1
 
 ## Resumen
 
@@ -30,7 +30,9 @@ Tales cantidades corresponden a las diferencias positivas que se determinen entr
 i) El saldo positivo de las cantidades anotadas en el registro REX; y
 ii) El monto de los aportes de capital enterados efectivamente en la empresa, más los aumentos y descontadas las disminuciones posteriores que se hayan efectuado del mismo, todos ellos reajustados de acuerdo al porcentaje de variación del Índice de Precios al Consumidor entre el mes anterior a la fecha de aporte, aumento o disminución de capital, y el mes anterior al término de giro.
 
-Estas empresas tributarán por esas rentas o cantidades con un impuesto del 35%, sólo respecto a la parte de las rentas o cantidades que correspondan a los propietarios contribuyentes de impuestos finales o propietarios no obligados a llevar contabilidad completa. Contra este impuesto, podrá deducirse la proporción que corresponda del saldo de créditos registrados en el registro SAC, aplicando cuando corresponda, la obligación de restitución conforme a los artículos 56 N° 3 y 63.
+Estas empresas tributarán por esas rentas o cantidades con un impuesto del 35%, sólo respecto a la parte de las rentas o cantidades que correspondan a los propietarios contribuyentes de impuestos finales o propietarios no obligados a llevar contabilidad completa. Contra este impuesto, podrá deducirse la proporción que corresponda del saldo de créditos registrados en el registro SAC Ley 21850
+Art. 9 N° 2
+D.O. 17.10.2026 .
 El exceso de créditos que se produzca, luego de imputar los créditos señalados al impuesto del 35% por término de giro, no podrá ser imputado a ninguna otra obligación tributaria, ni dará derecho a devolución.
 Respecto a la parte de las rentas o cantidades que correspondan a propietarios que consistan en empresas sujetas a las disposiciones de la letra A) o D) N° 3, del artículo 14, ésta deberá considerarse retirada o distribuida a dichos propietarios a la fecha del término de giro, con el crédito que les corresponda proporcionalmente.
 2.- Las empresas acogidas al N° 3 de la letra D) del artículo 14, cuyos propietarios tributan en base a retiros, deberán considerar retiradas, remesadas o distribuidas las rentas o cantidades acumuladas en ella, indicadas en el número 1.- precedente y tributar según las reglas señaladas en el mismo numeral. Para este efecto, deberán considerar como capital propio tributario de la empresa el determinado considerando el siguiente valor de los activos:

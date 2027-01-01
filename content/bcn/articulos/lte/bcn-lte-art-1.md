@@ -7,11 +7,11 @@
 - Fecha: N/A
 - Categoría: Timbres y Estampillas
 - Fuente oficial: https://www.bcn.cl/leychile/navegar?idNorma=7137
-- Hash SHA-256: 642ab0bb4aa4572c51393ea8944400475678aed4778329b5dff3850f41842519
+- Hash SHA-256: 6b5d0fe47f226461015e0bfc6335767c1d96b156bb114b717ad30cf6963dbc67
 
 ## Resumen
 
-Artículo 1°.- Grávase con el impuesto que se indica las siguientes actuaciones y documentos que den cuenta de los actos jurídicos, contratos y otras convenciones que se señalan: 1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.606 Decreto 174 EXENTO, HACIENDA N° 2 D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual. 2) DEROGADO. LEY 17990 Art. 1° a) D.O. 04.05.1981 3) Letras de cambio, libranzas, pagarés, NOTA créditos simples o docume…
+Artículo 1°.- Grávase con el impuesto que se indica las siguientes actuaciones y documentos que den cuenta de los actos jurídicos, contratos y otras convenciones que se señalan: 1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.701 Decreto 343 EXENTO, HACIENDA N° 2 D.O. 22.12.2026 y con un máximo de una unidad tributaria mensual. 2) DEROGADO. LEY 17990 Art. 1° a) D.O. 04.05.1981 3) Letras de cambio, libranzas, pagarés, NOTA créditos simples o docume…
 
 ## Referencias detectadas
 
@@ -21,10 +21,10 @@ Artículo 1°.- Grávase con el impuesto que se indica las siguientes actuacione
 
 Artículo 1°.- Grávase con el impuesto que se indica las siguientes actuaciones y documentos que den cuenta de los actos jurídicos, contratos y otras convenciones que se señalan:
 
-1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.606 Decreto 174 EXENTO,
+1) El protesto de cheques por falta de fondos, afecto a un impuesto de 1% del monto del cheque, con un mínimo de $5.701 Decreto 343 EXENTO,
 HACIENDA
 N° 2
-D.O. 23.06.2026 y con un máximo de una unidad tributaria mensual.
+D.O. 22.12.2026 y con un máximo de una unidad tributaria mensual.
 
 2) DEROGADO. LEY 17990
 Art. 1° a)

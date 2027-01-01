@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T02:54:20.324Z",
-  "total_documents": 19345,
+  "generated_at": "2027-01-01T18:26:06.608Z",
+  "total_documents": 19347,
   "by_source": {
-    "BCN": 5706,
+    "BCN": 5708,
     "SII": 13639
   },
   "by_type": {
-    "articulo": 5144,
+    "articulo": 5146,
     "norma": 562,
     "resolucion": 2065,
     "circular": 3770,
@@ -14,7 +14,7 @@
   },
   "by_year": {
     "1965": 100,
-    "1974": 612,
+    "1974": 613,
     "1975": 152,
     "1976": 159,
     "1977": 270,
@@ -36,7 +36,7 @@
     "1993": 81,
     "1994": 135,
     "1995": 214,
-    "1996": 361,
+    "1996": 362,
     "1997": 232,
     "1998": 321,
     "1999": 218,
@@ -94,20 +94,18 @@
     2027,
     2026
   ],
-  "touched_documents": 515,
-  "changed_documents": 1,
-  "last_scrape_at": "2027-01-01T02:54:19.426Z",
+  "touched_documents": 4723,
+  "changed_documents": 787,
+  "last_scrape_at": "2027-01-01T18:26:05.563Z",
   "bcn_coverage": {
     "base": [
       {
         "code": "LIR",
         "ok": true,
         "future_versions": [
-          "2027-01-01",
           "2029-01-01"
         ],
         "future_stored": [
-          "2027-01-01",
           "2029-01-01"
         ],
         "future_identical": [],
@@ -136,12 +134,8 @@
       {
         "code": "LTE",
         "ok": true,
-        "future_versions": [
-          "2027-01-01"
-        ],
-        "future_stored": [
-          "2027-01-01"
-        ],
+        "future_versions": [],
+        "future_stored": [],
         "future_identical": [],
         "future_failed": []
       },
@@ -165,11 +159,9 @@
         "code": "LRM",
         "ok": true,
         "future_versions": [
-          "2027-01-01",
           "2222-02-02"
         ],
         "future_stored": [
-          "2027-01-01",
           "2222-02-02"
         ],
         "future_identical": [],
@@ -202,10 +194,12 @@
     ],
     "modifiers_checked": true,
     "history_checked": false,
-    "modifiers_expected": 134,
-    "modifiers_stored": 134,
+    "modifiers_expected": 116,
+    "modifiers_stored": 116,
     "missing": [],
-    "listing_errors": [],
+    "listing_errors": [
+      "LIR"
+    ],
     "unavailable_in_leychile": [
       {
         "modifies": "LTE",
@@ -213,6 +207,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2026-12-31T18:12:09.075Z",
+  "bcn_coverage_checked_at": "2027-01-01T18:26:05.563Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
