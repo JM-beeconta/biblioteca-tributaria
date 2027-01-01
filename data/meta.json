@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:26:06.608Z",
+  "generated_at": "2027-01-01T22:24:16.182Z",
   "total_documents": 19347,
   "by_source": {
     "BCN": 5708,
@@ -94,9 +94,9 @@
     2027,
     2026
   ],
-  "touched_documents": 4723,
-  "changed_documents": 787,
-  "last_scrape_at": "2027-01-01T18:26:05.563Z",
+  "touched_documents": 515,
+  "changed_documents": 2,
+  "last_scrape_at": "2027-01-01T22:24:15.186Z",
   "bcn_coverage": {
     "base": [
       {
