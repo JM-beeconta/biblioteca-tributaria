@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:50:02.006Z",
+  "generated_at": "2027-01-02T17:06:39.843Z",
   "total_documents": 19347,
   "by_source": {
     "BCN": 5708,
@@ -94,9 +94,9 @@
     2027,
     2026
   ],
-  "touched_documents": 515,
-  "changed_documents": 2,
-  "last_scrape_at": "2027-01-02T02:50:00.989Z",
+  "touched_documents": 5035,
+  "changed_documents": 494,
+  "last_scrape_at": "2027-01-02T17:06:38.793Z",
   "bcn_coverage": {
     "base": [
       {
@@ -194,12 +194,10 @@
     ],
     "modifiers_checked": true,
     "history_checked": false,
-    "modifiers_expected": 116,
-    "modifiers_stored": 116,
+    "modifiers_expected": 134,
+    "modifiers_stored": 134,
     "missing": [],
-    "listing_errors": [
-      "LIR"
-    ],
+    "listing_errors": [],
     "unavailable_in_leychile": [
       {
         "modifies": "LTE",
@@ -207,6 +205,6 @@
       }
     ]
   },
-  "bcn_coverage_checked_at": "2027-01-01T18:26:05.563Z",
+  "bcn_coverage_checked_at": "2027-01-02T17:06:38.793Z",
   "bcn_coverage_scope": "base_and_modifiers"
 }
